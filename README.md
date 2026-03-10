@@ -4,9 +4,11 @@ A lightweight GUI for Meshtastic radios. Connects to a Meshtastic device over US
 
 Written in C. Single-file build, no cmake or complex toolchains needed.
 
-## Screenshot
+## Screenshots
 
-*(coming soon)*
+![shot1](screenshots/shot1.png)
+![shot2](screenshots/shot2.png)
+![shot3](screenshots/shot3.png)
 
 ## Dependencies
 

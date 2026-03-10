@@ -1,0 +1,25 @@
+# Build artifacts
+meshgui
+
+# Runtime data
+json/
+bbs_posts.txt
+
+# Claude Code
+.claude/
+
+# Editor/IDE
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Tarballs
+*.tar
+*.tar.gz
+*.tgz
